@@ -15,11 +15,11 @@
      youtube.com/@NASA/streams, change it here and commit. The TV picks it up the next time it plays. */
   var FEEDS = {
     nasa: '1NnJYU17ulc',
-    sen: 'fO9e9jnhYK8'
+    station: '-7rurBIgjgw'
   };
   var feed = (/[?&]feed=(\w+)/.exec(location.search) || [])[1];
   var id = (FEEDS.hasOwnProperty(feed) && FEEDS[feed]) || (/[?&]v=([\w-]{11})(&|$)/.exec(location.search) || [])[1];
-  if (!id) { document.body.textContent = 'This page plays live ISS video inside Easel. Add ?feed=nasa or ?feed=sen to the address.'; return; }
+  if (!id) { document.body.textContent = 'This page plays live ISS video inside Easel. Add ?feed=nasa or ?feed=station to the address.'; return; }
   var f = document.createElement('iframe');
   f.allow = 'autoplay; encrypted-media';
   f.src = 'https://www.youtube.com/embed/' + id + '?autoplay=1&mute=1&controls=0&playsinline=1&rel=0&iv_load_policy=3&disablekb=1&enablejsapi=1';
