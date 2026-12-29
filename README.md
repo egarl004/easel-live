@@ -4,4 +4,4 @@ One small page that plays live video from the International Space Station behind
 
 YouTube only plays inside pages that have a web address, and an installed TV app has none. Easel opens this page, and this page holds the YouTube player.
 
-Add `?v=` and a YouTube video ID to the address, for example `https://egarl004.github.io/easel-live/?v=fO9e9jnhYK8`.
+Open it with `?feed=nasa` or `?feed=sen`. The YouTube video ID for each feed is at the top of the script in `index.html`. NASA starts a new stream every few weeks or months: copy the new ID from https://www.youtube.com/@NASA/streams, change it there and commit.
